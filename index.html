@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Drawer: simple offline tools for Android</title>
+<meta name="description" content="Small Android apps that work offline. No account, no ads, no analytics. Your data stays on your phone.">
+<style>
+@font-face{font-family:Heebo;src:url(assets/Heebo.ttf) format("truetype");font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--bg:#f4f5f1;--ink:#18201c;--muted:#56615b;--line:#d3d9d2;--accent:#17684a}
+@media (prefers-color-scheme:dark){:root{--bg:#111512;--ink:#e7ece8;--muted:#9fada5;--line:#2c3630;--accent:#7ccba2}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:1.0625rem/1.6 Heebo,system-ui,sans-serif}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.5rem}
+a{color:var(--accent);text-underline-offset:.2em}
+header{display:flex;justify-content:space-between;align-items:center;padding-top:1.25rem}
+header strong{font-weight:800}
+header a,footer a{display:inline-block;padding:.75rem 0}
+.hero{padding:5rem 0 4rem}
+h1{font-size:clamp(2.5rem,8vw,4.75rem);line-height:1.02;letter-spacing:-.03em;font-weight:800;max-width:14ch;text-wrap:balance}
+.hero p{margin-top:1.5rem;font-size:1.25rem;color:var(--muted);max-width:34rem}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.5rem,3vw,2rem);align-items:start}
+.shots img{display:block;width:100%;height:auto;border-radius:clamp(.75rem,3vw,1.75rem);border:1px solid var(--line)}
+.shots img:nth-child(2){margin-top:2.5rem}
+h2{font-size:1.75rem;line-height:1.2;letter-spacing:-.01em;font-weight:800}
+section{padding-top:6rem}
+.ideas{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem;margin-top:2rem}
+.ideas div{border-top:2px solid var(--ink);padding-top:1rem}
+h3{font-size:1.125rem;font-weight:700}
+.ideas p,.apps p{color:var(--muted)}
+.apps{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));column-gap:3rem;margin-top:1.5rem}
+.apps li{display:flex;gap:1rem;padding:1.25rem 0;border-bottom:1px solid var(--line)}
+.apps img{width:3.5rem;height:3.5rem;flex:none}
+.apps p{line-height:1.45;font-size:1rem}
+.note{margin-top:1.5rem;color:var(--muted)}
+footer{margin-top:6rem;border-top:1px solid var(--line);padding-top:1rem;padding-bottom:3rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 2rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <strong>Pocket Drawer</strong>
+    <a href="privacy/">Privacy</a>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>Small tools that stay on your phone.</h1>
+      <p>Simple Android apps for everyday jobs. Each one does one thing, works with no connection, and keeps what you enter with you.</p>
+    </div>
+    <div class="shots">
+      <img src="assets/shot-pantry.png" width="600" height="1333" alt="Pantry Expiry listing food by how soon it expires">
+      <img src="assets/shot-fuellog.png" width="600" height="1333" alt="Fuel Log showing average fuel consumption and recent fill-ups">
+      <img src="assets/shot-intervals.png" width="600" height="1333" alt="Interval Timer during a work phase with a large countdown">
+    </div>
+    <section aria-labelledby="ideas">
+      <h2 id="ideas">Like a drawer, not a service</h2>
+      <div class="ideas">
+        <div>
+          <h3>Offline first</h3>
+          <p>None of the apps asks for internet access. They work on a plane, in a basement or at the gas station with no signal.</p>
+        </div>
+        <div>
+          <h3>Yours</h3>
+          <p>No account, no ads, no analytics. We run no server, so we never receive your data.</p>
+        </div>
+        <div>
+          <h3>Simple</h3>
+          <p>Open it, do the thing, close it. No feeds, no streaks and nothing to learn first.</p>
+        </div>
+      </div>
+    </section>
+    <section aria-labelledby="apps">
+      <h2 id="apps">In the drawer</h2>
+      <ul class="apps">
+        <li><img src="assets/diary.png" width="192" height="192" alt=""><div><h3>Diary</h3><p>A private daily page. See at a glance which days you wrote.</p></div></li>
+        <li><img src="assets/fileeditor.png" width="192" height="192" alt=""><div><h3>File Editor</h3><p>Plain text files in a folder you choose.</p></div></li>
+        <li><img src="assets/fuellog.png" width="192" height="192" alt=""><div><h3>Fuel Log</h3><p>Fill-ups, real consumption and service due dates.</p></div></li>
+        <li><img src="assets/intervals.png" width="192" height="192" alt=""><div><h3>Interval Timer</h3><p>Work and rest you can read from across the room.</p></div></li>
+        <li><img src="assets/migraine.png" width="192" height="192" alt=""><div><h3>Migraine Diary</h3><p>Log an attack quickly and give your doctor a clear summary.</p></div></li>
+        <li><img src="assets/pantry.png" width="192" height="192" alt=""><div><h3>Pantry Expiry</h3><p>Use food before it goes off.</p></div></li>
+        <li><img src="assets/compressor.png" width="192" height="192" alt=""><div><h3>Photo Shrink</h3><p>Make photos small enough to send, without uploading them.</p></div></li>
+        <li><img src="assets/shifts.png" width="192" height="192" alt=""><div><h3>Shift Pay</h3><p>Log shifts and know what the period will pay.</p></div></li>
+      </ul>
+      <p class="note">Coming to Google Play.</p>
+    </section>
+  </main>
+  <footer>
+    <a href="mailto:pocketdrawerapps@gmail.com">pocketdrawerapps@gmail.com</a>
+    <a href="privacy/">Privacy policy</a>
+  </footer>
+</div>
+</body>
+</html>
