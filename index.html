@@ -5,16 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pocket Drawer: simple offline tools for Android</title>
 <meta name="description" content="Small Android apps that work offline. No account, no ads, no analytics. Your data stays on your phone.">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pocketdrawer.github.io/">
+<meta property="og:title" content="Pocket Drawer: simple offline tools for Android">
+<meta property="og:description" content="Small Android apps that work offline. No account, no ads, no analytics. Your data stays on your phone.">
+<meta property="og:image" content="https://pocketdrawer.github.io/assets/social-preview.jpg">
+<meta property="og:image:width" content="1344">
+<meta property="og:image:height" content="756">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pocket Drawer: simple offline tools for Android">
+<meta name="twitter:description" content="Small Android apps that work offline. No account, no ads, no analytics. Your data stays on your phone.">
+<meta name="twitter:image" content="https://pocketdrawer.github.io/assets/social-preview.jpg">
 <style>
 @font-face{font-family:Heebo;src:url(assets/Heebo.ttf) format("truetype");font-weight:100 900;font-display:swap}
-:root{color-scheme:light dark;--bg:#f4f5f1;--ink:#18201c;--muted:#56615b;--line:#d3d9d2;--accent:#17684a}
-@media (prefers-color-scheme:dark){:root{--bg:#111512;--ink:#e7ece8;--muted:#9fada5;--line:#2c3630;--accent:#7ccba2}}
+:root{color-scheme:light dark;--bg:#f4f5f1;--ink:#1a1d1a;--muted:#56615b;--line:#d3d9d2;--accent:#0e4d57}
+@media (prefers-color-scheme:dark){:root{--bg:#111512;--ink:#e7ece8;--muted:#9fada5;--line:#2c3630;--accent:#7cc7d6}}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);font:1.0625rem/1.6 Heebo,system-ui,sans-serif}
 .wrap{max-width:60rem;margin:0 auto;padding:0 1.5rem}
 a{color:var(--accent);text-underline-offset:.2em}
 header{display:flex;justify-content:space-between;align-items:center;padding-top:1.25rem}
-header strong{font-weight:800}
+header strong{display:flex;align-items:center;gap:.5rem;font-weight:800}
+header strong img{width:1.75rem;height:auto}
 header a,footer a{display:inline-block;padding:.75rem 0}
 .hero{padding:5rem 0 4rem}
 h1{font-size:clamp(2.5rem,8vw,4.75rem);line-height:1.02;letter-spacing:-.03em;font-weight:800;max-width:14ch;text-wrap:balance}
@@ -25,7 +39,7 @@ h1{font-size:clamp(2.5rem,8vw,4.75rem);line-height:1.02;letter-spacing:-.03em;fo
 h2{font-size:1.75rem;line-height:1.2;letter-spacing:-.01em;font-weight:800}
 section{padding-top:6rem}
 .ideas{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem;margin-top:2rem}
-.ideas div{border-top:2px solid var(--ink);padding-top:1rem}
+.ideas div{border-top:2px solid #e34a27;padding-top:1rem}
 h3{font-size:1.125rem;font-weight:700}
 .ideas p,.apps p{color:var(--muted)}
 .apps{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));column-gap:3rem;margin-top:1.5rem}
@@ -39,7 +53,7 @@ footer{margin-top:6rem;border-top:1px solid var(--line);padding-top:1rem;padding
 <body>
 <div class="wrap">
   <header>
-    <strong>Pocket Drawer</strong>
+    <strong><img src="assets/pocket-icon.png" width="28" height="34" alt="">Pocket Drawer</strong>
     <a href="privacy/">Privacy</a>
   </header>
   <main>
